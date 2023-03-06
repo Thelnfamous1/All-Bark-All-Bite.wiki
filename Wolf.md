@@ -16,11 +16,14 @@ They love picking up these items off the ground and eating them as well.
 When tamed, it has three manual command settings: Sit, Follow, and Free. Right-clicking it will cycle through each setting.
 
 ## Hunt Targets and Hostiles
-Wolves are natural predators of sheep, pigs, goats, chickens and rabbits, and attack skeletons on sight. 
+Wolves are natural predators of sheep, pigs, goats, chickens and rabbits, and attack skeletons and foxes on sight. 
 If a Wolf is alone, it will attempt to sneak up on prey and pounce on it.
 If other Wolves are nearby, they will quickly dispatch the target together.
 
 Unlike other tamed animals, tamed Wolves will still hunt prey.
+
+## Avoidance
+Wild wolves are naturally fearful of non-sneaking Players and Llamas, running away if near.
 
 ## Sleeping
 When untamed or set to Free, Wolves will seek out shelter and go to sleep during the day.
