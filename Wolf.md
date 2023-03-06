@@ -13,7 +13,7 @@ When tamed, it has three manual command settings: Follow, Sit, and Wander. Right
 ## Hunt Targets and Hostiles
 Wolves are natural predators of sheep, pigs, goats, chickens and rabbits, and attack skeletons on sight. 
 If a Wolf is alone, it will attempt to sneak up on prey and pounce on it.
-If in a pack, the wolves will quickly dispatch the target together.
+If other Wolves are nearby, they will quickly dispatch the target together.
 
 ## Pack Formation
 Wolves are social animals, and love to group up with each other in the wild. Wolf pups love to chase and pounce on each other.
