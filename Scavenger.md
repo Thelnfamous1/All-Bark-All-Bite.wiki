@@ -1,3 +1,5 @@
+![Scavenger](https://user-images.githubusercontent.com/61263845/223024417-f8ca6c35-6f1c-4cf4-98bd-fcb08ac33101.png)
+
 The Scavenger is a hostile Illager attack dog.
 
 ## Spawning
