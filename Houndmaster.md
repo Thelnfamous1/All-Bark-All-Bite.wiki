@@ -4,7 +4,7 @@ The Houndmaster is a new Illager armed with a Bow that summons hostile attack do
 They spawn in Houndmaster Kennels that generate as a part of Pillager Outposts. They also show up in later waves of Raids.
 
 ## Attacking
-A Houndmaster will summon three tamed Scavengers upon spawning. If any of its Scavengers fall in battle, they will summon more to replace them after a cooldown of at least thirty seconds.
+A Houndmaster will summon three tamed Scavengers upon spawning, or tame up to three untamed Scavengers nearby. If any of its Scavengers fall in battle, they will summon more to replace them after a cooldown of at least thirty seconds.
 The Houndmaster will keep its distance from a target, firing its Bow while its Scavengers rush in to maul the target.
 
 ## Drops
