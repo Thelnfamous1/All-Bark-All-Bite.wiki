@@ -5,7 +5,7 @@ They can be found in the chest that generates in Houndmaster Kennels and also dr
 
 ## Usage
 Right-clicking will activate the Whistle, playing a sound and emitting a command to all pets of the user currently loaded into the level.
-A pet can be right-clicked to "bind" it to the Whistle, making it so only that pet responds to the user's whistle commands.
+A pet can be right-clicked to "bind" it to the Whistle, making it so only that pet responds to the user's Whistle commands.
 
 ## GUI
 Sneak & right-click to open up the Whistle screen. 
