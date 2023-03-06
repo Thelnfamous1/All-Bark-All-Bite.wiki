@@ -1,3 +1,5 @@
+![Houndmaster](https://user-images.githubusercontent.com/61263845/223024387-0ba2e3c8-b256-4fe0-898d-2a5f4a76d71d.png)
+
 The Houndmaster is a new Illager armed with a Bow that summons hostile attack dogs called Scavengers.
 
 ## Spawning
