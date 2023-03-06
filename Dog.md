@@ -22,7 +22,7 @@ If other Dogs are nearby, they will quickly dispatch the target together.
 Tamed Dogs do not hunt prey.
 
 ## Sleeping
-When untamed or set to Free, Dogs will seek out shelter and go to sleep during the day.
+When untamed or set to Free, Dogs will seek out shelter and go to sleep at night.
 
 ## Playing Fetch
 If you throw a Bone or a Stick near a Dog, it will run over, pick it up, and bring it back to you.
