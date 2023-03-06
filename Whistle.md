@@ -1,3 +1,5 @@
+![Whistle](https://user-images.githubusercontent.com/61263845/223024473-0eb33194-21b4-49ea-84e5-2878e1b8ac6b.png)
+
 The Whistle is a new item that allows you to control your pets from a distance.
 
 ## Obtaining
