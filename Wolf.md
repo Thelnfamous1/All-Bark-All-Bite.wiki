@@ -20,6 +20,8 @@ Wolves are natural predators of sheep, pigs, goats, chickens and rabbits, and at
 If a Wolf is alone, it will attempt to sneak up on prey and pounce on it.
 If other Wolves are nearby, they will quickly dispatch the target together.
 
+Unlike other tamed animals, Wolves will still hunt prey.
+
 ## Sleeping
 When untamed or set to Free, Wolves will seek out shelter and go to sleep during the day.
 
