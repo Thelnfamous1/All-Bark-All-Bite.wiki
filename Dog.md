@@ -7,6 +7,8 @@ It generates as a part of Villages and also periodically spawns in them whenever
 It can be tamed with any meat items as well as things like apples, baked potatoes and carrots. These items also serve to breed them and heal them.
 They love picking up these items off the ground and eating them as well.
 
+Dogs will also follow any players holding these items.
+
 ## Manual Commands
 When tamed, it has three manual command settings: Follow, Sit, and Wander. Right-clicking it will cycle through each setting.
 
