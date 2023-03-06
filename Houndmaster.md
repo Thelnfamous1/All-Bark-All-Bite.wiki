@@ -1,4 +1,4 @@
-The Houndmaster is a new Illager armed with a bow that summons hostile attack dogs called Scavengers.
+The Houndmaster is a new Illager armed with a Bow that summons hostile attack dogs called Scavengers.
 
 ## Spawning
 They spawn in Houndmaster Kennels that generate as a part of Pillager Outposts. They also show up in later waves of Raids.
