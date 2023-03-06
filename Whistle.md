@@ -15,8 +15,8 @@ You may also "unbind" a Whistle that is bound to a specific pet, enabling it to 
 ## Commands
 * Attack: When aiming at a target, pets capable of attacking will attack the target.
 * Come: Pets will pathfind or teleport to a position near you.
-* Follow: Pets will loosely follow you.
+* Follow: Pets capable of following will loosely follow you.
 * Free: Pets will freely roam around.
 * Go: When aiming at a position or an entity, pets will pathfind to it.
-* Heel: Pets will closely follow you.
+* Heel: Pets capable of following will closely follow you.
 * Sit: Pets capable of sitting will sit down and stay in place.
