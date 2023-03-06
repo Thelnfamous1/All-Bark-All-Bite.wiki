@@ -1,7 +1,7 @@
 The iconic Wolf, reimagined into a beast of prey.
 
 ## Spawning
-It spawns as a part of Forests, Taigas and Groves.
+It spawns in various types of Forests, Taigas and Groves.
 
 ## Taming & Breeding
 Naturally spawned Wolves cannot be tamed, and will avoid Players who approach them without sneaking.
