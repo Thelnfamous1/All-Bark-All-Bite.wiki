@@ -10,7 +10,7 @@ They love picking up these items off the ground and eating them as well.
 Dogs will also follow any players holding these items.
 
 ## Manual Commands
-When tamed, it has three manual command settings: Follow, Sit, and Wander. Right-clicking it will cycle through each setting.
+When tamed, it has three manual command settings: Sit, Follow and Free. Right-clicking it will cycle through each setting.
 
 ## Hunt Targets and Hostiles
 Dogs are natural predators of chickens and rabbits, and attack skeletons on sight.
