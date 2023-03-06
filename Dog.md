@@ -1,4 +1,4 @@
-![Dog](https://media.forgecdn.net/attachments/thumbnails/629/286/310/172/dog.png)
+![Dog](https://user-images.githubusercontent.com/61263845/223024347-b3c91f1e-45f8-4cd0-bd21-08b1dbb61392.png)
 
 The Dog is a new neutral, tame-able mob.
 
