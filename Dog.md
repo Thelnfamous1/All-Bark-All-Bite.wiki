@@ -1,3 +1,5 @@
+![Dog](https://media.forgecdn.net/attachments/thumbnails/629/286/310/172/dog.png)
+
 The Dog is a new neutral, tame-able mob.
 
 ## Spawning
