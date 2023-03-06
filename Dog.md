@@ -18,7 +18,7 @@ If a Dog is alone, it will attempt to sneak up on prey and pounce on it.
 If other Dogs are nearby, they will quickly dispatch the target together.
 
 ## Sleeping
-When untamed or set to Free, Dogs will seek out shelter and go to sleep at nighttime.
+When untamed or set to Free, Dogs will seek out shelter and go to sleep during the day.
 
 ## Playing Fetch
 If you throw a Bone or a Stick near a dog, it will run over, pick it up, and bring it back to you.
