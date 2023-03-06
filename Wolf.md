@@ -1,3 +1,5 @@
+![Wolf](https://user-images.githubusercontent.com/61263845/223024552-4a1ff11f-39d6-4af0-91e8-49025b7b5c91.png)
+
 The iconic Wolf, reimagined into a beast of prey.
 
 ## Spawning
