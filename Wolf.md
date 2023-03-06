@@ -4,7 +4,12 @@ The iconic Wolf, reimagined into a beast of prey.
 It spawns as a part of Forests, Taigas and Groves.
 
 ## Taming & Breeding
-It can be tamed with any meat items. These items also serve to breed them and heal them.
+Naturally spawned Wolves cannot be tamed, and will avoid Players who approach them without sneaking.
+If you breed two Wolves, the baby Wolf that spawns will trust you and also not run away from any Players.
+Trusting Wolves cannot be controlled by the Player, but will defend them if attacked and follow any Players holding meat.
+Give twenty bones to a trusting Wolf to tame it.
+
+Wolves can be bred and healed with any meat items.
 They love picking up these items off the ground and eating them as well.
 
 ## Manual Commands
