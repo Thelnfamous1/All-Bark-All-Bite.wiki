@@ -1,0 +1,8 @@
+The Scavenger is a hostile Illager attack dog.
+
+## Spawning
+They spawn alongside a Houndmaster in Houndmaster Kennels, which generate as a part of Pillager Outposts.
+
+## Attacking
+They are trained to attack Players, Villagers and Iron Golems on sight. 
+They are usually found in groups of three as pets of a Houndmaster.
