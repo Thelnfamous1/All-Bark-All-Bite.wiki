@@ -21,7 +21,8 @@ If a Wolf is alone, it will attempt to sneak up on prey and pounce on it.
 If other Wolves are nearby, they will quickly dispatch the target together.
 
 ## Pack Formation
-Wolves are social animals, and love to group up with each other in the wild. Wolf pups love to chase and pounce on each other.
+Wolves are social animals, and love to group up with each other in the wild.
+Wolf pups love to chase and pounce on each other, while adults simply enjoy each other's company.
 
 ## Howling
 If a Wolf is alone, it will periodically howl in search of a pack. If another Wolf answers its call, it will pathfind to the approximate location of it.
