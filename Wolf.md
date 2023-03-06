@@ -25,7 +25,7 @@ If other Wolves are nearby, they will quickly dispatch the target together.
 Unlike other tamed animals, tamed Wolves will still hunt prey.
 
 ## Avoidance
-Wild wolves are naturally fearful of non-sneaking Players and Llamas, running away if near.
+Wild Wolves are naturally fearful of non-sneaking Players and Llamas, running away if near.
 
 ## Sleeping
 When untamed or set to Free, Wolves will seek out shelter and go to sleep during the day.
