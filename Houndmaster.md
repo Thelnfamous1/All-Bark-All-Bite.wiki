@@ -5,6 +5,7 @@ They spawn in Houndmaster Kennels that generate as a part of Pillager Outposts. 
 
 ## Attacking
 A Houndmaster will summon three tamed Scavengers upon spawning. If any of its Scavengers fall in battle, they will summon more to replace them after a cooldown of at least thirty seconds.
+The Houndmaster will keep its distance from a target, firing its Bow while its Scavengers rush in to maul the target.
 
 ## Drops
 A Whistle and an Emerald.
