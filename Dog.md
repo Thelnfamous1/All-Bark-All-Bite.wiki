@@ -25,7 +25,7 @@ Tamed Dogs do not hunt prey.
 When untamed or set to Free, Dogs will seek out shelter and go to sleep during the day.
 
 ## Playing Fetch
-If you throw a Bone or a Stick near a dog, it will run over, pick it up, and bring it back to you.
+If you throw a Bone or a Stick near a Dog, it will run over, pick it up, and bring it back to you.
 
 ## Digging
-If you give a Dog a Bone, it will bury it nearby and gift you a livestock-related item such as leather, a rabbit's foot or even a goat horn!
+If you give a Dog a Bone, it will bury it nearby and gift you a livestock-related item such as Leather, a Rabbit's Foot or even a Goat Horn!
