@@ -8,10 +8,12 @@ It can be tamed with any meat items as well as things like apples, baked potatoe
 They love picking up these items off the ground and eating them as well.
 
 ## Manual Commands
-It has three manual command settings: Follow, Sit, and Wander. Right-clicking it will cycle through each setting.
+When tamed, it has three manual command settings: Follow, Sit, and Wander. Right-clicking it will cycle through each setting.
 
 ## Hunt Targets and Hostiles
 Dogs are natural predators of chickens and rabbits, and attack skeletons on sight.
+If a Dog is alone, it will attempt to sneak up on prey and pounce on it.
+If other Dogs are nearby, they will quickly dispatch the target together.
 
 ## Playing Fetch
 If you throw a Bone or a Stick near a dog, it will run over, pick it up, and bring it back to you.
