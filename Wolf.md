@@ -1,0 +1,22 @@
+The iconic Wolf, reimagined into a beast of prey.
+
+## Spawning
+It spawns as a part of Forests, Taigas and Groves.
+
+## Taming & Breeding
+It can be tamed with any meat items. These items also serve to breed them and heal them.
+They love picking up these items off the ground and eating them as well.
+
+## Manual Commands
+When tamed, it has three manual command settings: Follow, Sit, and Wander. Right-clicking it will cycle through each setting.
+
+## Hunt Targets and Hostiles
+Wolves are natural predators of sheep, pigs, goats, chickens and rabbits, and attack skeletons on sight. 
+If a Wolf is alone, it will attempt to sneak up on prey and pounce on it.
+If in a pack, the wolves will quickly dispatch the target together.
+
+## Pack Formation
+Wolves are social animals, and love to group up with each other in the wild. Wolf pups love to chase and pounce on each other.
+
+## Howling
+If a Wolf is alone, it will periodically howl in search of a pack. If another Wolf answers its call, it will pathfind to the approximate location of it.
