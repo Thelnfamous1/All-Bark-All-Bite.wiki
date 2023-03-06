@@ -17,6 +17,8 @@ Dogs are natural predators of chickens and rabbits, and attack skeletons on sigh
 If a Dog is alone, it will attempt to sneak up on prey and pounce on it.
 If other Dogs are nearby, they will quickly dispatch the target together.
 
+Tamed Dogs do not hunt prey.
+
 ## Sleeping
 When untamed or set to Free, Dogs will seek out shelter and go to sleep during the day.
 
