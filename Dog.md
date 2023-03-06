@@ -26,4 +26,4 @@ When untamed or set to Free, Dogs will seek out shelter and go to sleep during t
 If you throw a Bone or a Stick near a dog, it will run over, pick it up, and bring it back to you.
 
 ## Digging
-If you give a Dog a bone, it will bury it nearby and gift you a livestock-related item such as leather, a rabbit's foot or even a goat horn!
+If you give a Dog a Bone, it will bury it nearby and gift you a livestock-related item such as leather, a rabbit's foot or even a goat horn!
